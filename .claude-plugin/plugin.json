@@ -1,0 +1,14 @@
+{
+  "name": "fair-ad-monetization",
+  "displayName": "Fair Ad Monetization",
+  "version": "1.0.0",
+  "description": "Plan and build ad-supported games and apps: where ads go, frequency limits, revenue estimates, experiments and a pre-release checklist.",
+  "author": {
+    "name": "FNfilas",
+    "url": "https://github.com/FNfilas"
+  },
+  "homepage": "https://github.com/FNfilas/monetizace-reklamou",
+  "repository": "https://github.com/FNfilas/monetizace-reklamou",
+  "license": "MIT",
+  "keywords": ["monetization", "ad-placement", "rewarded-ads", "mobile-games", "retention", "app-design"]
+}
