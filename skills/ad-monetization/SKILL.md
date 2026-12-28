@@ -171,7 +171,7 @@ assert.deepEqual(
 Events: `ad_offer_shown`, `ad_offer_accepted`, `ad_offer_declined`, `ad_started`, `ad_completed`, `ad_reward_granted`, `ad_failed`, `session_end`. Store placement, format, network, test variant and actual revenue with each.
 
 - **ARPDAU from ads** = sum over formats of (impressions per daily user × eCPM ÷ 1000)
-- **Example with invented numbers:** 2 rewarded × $10 + 4 interstitial × $4 gives $0.036 per user, or $360 a day at 10,000 daily users.
+- **Example with invented numbers:** 2 rewarded at a 10 USD eCPM plus 4 interstitials at a 4 USD eCPM give 0.036 USD per user, or 360 USD a day at 10,000 daily users.
 - **Lifetime value** = ARPDAU × average number of active days. Never decide on ARPDAU alone.
 
 Test rules:
@@ -182,15 +182,15 @@ Test rules:
 
 ## Platform rules and law
 
-Checked on 28 December 2026. Rules change, so tell the user to confirm the current wording before release. This is not legal advice.
+Checked on 28 December 2026. Rules change, so tell the user to confirm the current wording on the official policy pages before release. This is not legal advice.
 
-- **Google Play:** full-screen ads must not surprise users at the start of a level or content, and must be closable within 15 seconds. Opt-in rewarded ads are exempt. https://support.google.com/googleplay/android-developer/answer/9857753
-- **AdMob interstitials:** not at launch or exit, at most one per two user actions, never two in a row. https://support.google.com/admob/answer/6201362
-- **AdMob rewarded:** opt-in for each ad, reward disclosed first, no cash or gift cards, declining must not limit normal use. https://support.google.com/admob/answer/7313578
-- **App Store:** ads only in the main app, not in widgets or notifications. Visible close button, a way to report inappropriate ads, no artificial inflation of impressions, tracking only with permission. Rewarding someone for watching an ad is allowed. https://developer.apple.com/app-store/review/guidelines/
-- **Consent in the EEA, UK and Switzerland:** personalized Google ads need a certified consent platform that uses the TCF. Without it only limited ads run. https://support.google.com/admob/answer/13554116
+- **Google Play:** full-screen ads must not surprise users at the start of a level or content, and must be closable within 15 seconds. Opt-in rewarded ads are exempt.
+- **AdMob interstitials:** not at launch or exit, at most one per two user actions, never two in a row.
+- **AdMob rewarded:** opt-in for each ad, reward disclosed first, no cash or gift cards, declining must not limit normal use.
+- **App Store:** ads only in the main app, not in widgets or notifications. Visible close button, a way to report inappropriate ads, no artificial inflation of impressions, tracking only with permission. Rewarding someone for watching an ad is allowed.
+- **Consent in the EEA, UK and Switzerland:** personalized Google ads need a certified consent platform that uses the TCF. Without it only limited ads run.
 - **EU law today:** unfair and misleading practices are banned (Directive 2005/29/EC). GDPR covers profiling and consent, and the DSA adds duties for online platforms.
-- **EU law in progress:** the Digital Fairness Act was proposed on 11 November 2026 and is not in force. It targets manipulative interfaces and addictive features. https://en.wikipedia.org/wiki/Digital_Fairness_Act
+- **EU law in progress:** the Digital Fairness Act was proposed on 11 November 2026 and is not in force. It targets manipulative interfaces and addictive features.
 - **Other countries:** look up local consumer, privacy and child-protection rules for each target market.
 
 ## Checklist before release
@@ -219,5 +219,5 @@ For a plan, deliver these parts. For a coding task, deliver the code and a short
 
 ## Background
 
-- Difficulty and retention field experiment: https://business.columbia.edu/sites/default/files-efs/citation_file_upload/Personalized_games.pdf
-- Ads and retention, Sensor Tower: https://investgame.net/wp-content/uploads/2026/03/2026-03-26-st-adhybrid-monetization_wp.pdf
+- Difficulty and retention: Ascarza, Netzer and Runge, "Personalized game design for improved user retention and monetization in freemium games"
+- Ads and retention: Sensor Tower, "Ad Monetization Without Killing Retention"
